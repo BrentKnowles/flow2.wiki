@@ -1,4 +1,5 @@
-Welcome to the flow2 wiki!
+# Recent Changes
+- set up defaultbox instead of the way I was handling the old colors / fill of the original boxes
 
 # Scripting
 * image(D:\Brent\Documents\tests\axx\uxxx_06.png,600,-100,300,300,0.9,1); 
