@@ -15,6 +15,7 @@
 * actionboxthick
 * actionboxgradient - column 1 = 1; column 2 = color as int (gradient will then gradient between actionboxcolor and actionboxgradientcolor
 **same as above but "outcomebox"
+**same as above but "defaultbox" -- NOTE: This replaces the **fillcolor **and **boxlinewidth **fields
 * secondline_thick
 * secondline_color
 * secondaryFontColor
