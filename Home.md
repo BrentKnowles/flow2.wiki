@@ -4,6 +4,7 @@ Welcome to the flow2 wiki!
 * image(D:\Brent\Documents\tests\axx\uxxx_06.png,600,-100,300,300,0.9,1); 
 * calloutbox(text,10,10,1); draws a smaller box with text in upper left of current box"
 * line(7); -- draws a line from me to box with id=7
+* text("hello there",-16760832);  -- second param is color
 
 # Formats
 * actionboxcolor
