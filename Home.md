@@ -7,12 +7,18 @@ Welcome to the flow2 wiki!
 * text("hello there",-16760832);  -- second param is color
 
 # Formats
+* boxlinewidth  - (?) I think this is the second lne?
+* secondline_color - color of the Line() scripting parameter
 * actionboxcolor
 * actionboxthick
+* actionboxgradient
+**same as above but "outcomebox"
 * secondline_thick
 * secondline_color
 * secondaryFontColor
-
+* secondaryFontName
+* secondaryFontSize
+* calloutboxcolor
 
 ## Text Field
 &en& - will line feed headings
