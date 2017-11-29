@@ -13,14 +13,16 @@
 * secondline_color - color of the Line() scripting parameter
 * actionboxcolor
 * actionboxthick
-* actionboxgradient
+* actionboxgradient - column 1 = 1; column 2 = color as int (gradient will then gradient between actionboxcolor and actionboxgradientcolor
 **same as above but "outcomebox"
 * secondline_thick
 * secondline_color
 * secondaryFontColor
 * secondaryFontName
 * secondaryFontSize
-* calloutboxcolor
+* calloutboxcolor (SHOULD redo this to be like other boxes)
+* orphan (need to add thsi to the box format)
+*
 
 ## Text Field
 &en& - will line feed headings
