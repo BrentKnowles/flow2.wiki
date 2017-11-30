@@ -11,11 +11,6 @@
 # Formats
 * boxlinewidth  - (?) I think this is the second lne?
 * secondline_color - color of the Line() scripting parameter
-* actionboxcolor
-* actionboxthick
-* actionboxgradient - column 1 = 1; column 2 = color as int (gradient will then gradient between actionboxcolor and actionboxgradientcolor
-**same as above but "outcomebox"
-**same as above but "defaultbox" -- NOTE: This replaces the **fillcolor** and **boxlinewidth** fields
 * secondline_thick
 * secondline_color
 * secondaryFontColor
@@ -24,6 +19,17 @@
 * calloutboxcolor (SHOULD redo this to be like other boxes) DO WE have a way to set thickness here?
 * orphan (need to add thsi to the box format)
 *
+
+## Box Formats
+These are special and can be created on the fly.
+*{box}actionbox
+* actionboxcolor
+* actionboxthick
+* actionboxgradient - column 1 = 1; column 2 = color as int (gradient will then gradient between actionboxcolor and actionboxgradientcolor
+* actionboxfont - override font used
+* actionboxfontsize - override font size used
+**same as above but "outcomebox"
+**same as above but "defaultbox" -- NOTE: This replaces the **fillcolor** and **boxlinewidth** fields
 
 ## Text Field
 &en& - will line feed headings
