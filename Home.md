@@ -12,12 +12,12 @@
 * secondline_color - color of the Line() scripting parameter
 * secondline_thick
 * secondline_color
+* calloutboxcolor (SHOULD redo this to be like other boxes) DO WE have a way to set thickness here?
+* orphan (need to add thsi to the box format)
+Description Text (body text) has its own font (the nodeNote)
 * secondaryFontColor
 * secondaryFontName
 * secondaryFontSize
-* calloutboxcolor (SHOULD redo this to be like other boxes) DO WE have a way to set thickness here?
-* orphan (need to add thsi to the box format)
-*
 
 ## Box Formats
 These are special and can be created on the fly.
