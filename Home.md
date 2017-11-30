@@ -28,6 +28,9 @@ These are special and can be created on the fly.
 * actionboxfont - override font used
 * actionboxfontsize - override font size used
 * actionboxfontcolor
+* heading1secondaryfont  - for the nodeNote text
+* heading1secondaryfontsize 
+* heading1secondaryfontcolor
 **same as above but "outcomebox"
 **same as above but "defaultbox" -- NOTE: This replaces the **fillcolor** and **boxlinewidth** fields
 
