@@ -21,7 +21,7 @@
 * secondaryFontColor
 * secondaryFontName
 * secondaryFontSize
-* calloutboxcolor (SHOULD redo this to be like other boxes)
+* calloutboxcolor (SHOULD redo this to be like other boxes) DO WE have a way to set thickness here?
 * orphan (need to add thsi to the box format)
 *
 
