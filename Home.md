@@ -27,6 +27,7 @@ These are special and can be created on the fly.
 * actionboxgradient - column 1 = 1; column 2 = color as int (gradient will then gradient between actionboxcolor and actionboxgradientcolor
 * actionboxfont - override font used
 * actionboxfontsize - override font size used
+* actionboxfontcolor
 **same as above but "outcomebox"
 **same as above but "defaultbox" -- NOTE: This replaces the **fillcolor** and **boxlinewidth** fields
 
