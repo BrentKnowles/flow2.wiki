@@ -9,7 +9,6 @@
 * text(date,-16760832); will show the date
 
 # Formats
-* boxlinewidth  - (?) I think this is the second lne?
 * secondline_color - color of the Line() scripting parameter
 * secondline_thick
 * secondline_color
