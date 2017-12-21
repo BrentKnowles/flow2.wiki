@@ -1,6 +1,9 @@
 # Recent Changes
 - set up defaultbox instead of the way I was handling the old colors / fill of the original boxes
 
+# Drawing Rules
+* We center text in the boxes unless there's secondary text
+* if primary text > 20 characters then secondary text is aligned to bottom, else center
 # Scripting
 * image(D:\Brent\Documents\tests\axx\uxxx_06.png,600,-100,300,300,0.9,1); 
 * calloutbox(text,10,10,1); draws a smaller box with text in upper left of current box"
